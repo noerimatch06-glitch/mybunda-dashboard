@@ -13,6 +13,7 @@ export async function POST(request: Request) {
     data: {
       nama: body.nama,
       email: body.email,
+      password: "123456",
     },
   });
 
